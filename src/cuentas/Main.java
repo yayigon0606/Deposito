@@ -19,6 +19,6 @@ public class Main {
         // Operaciones de ingreso y retiro
         cuenta1.retirar(2300);
         cuenta1.ingresar(685);
-        // retiro
+        // Modificación realizada para el segundo commit de la tarea
     }
 }
